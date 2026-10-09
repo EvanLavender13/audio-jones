@@ -5,17 +5,34 @@
   "drawableCount": 0,
   "drawables": [],
   "effects": {
+    "accumBlendIntensity": 1.0,
+    "accumBlendMode": 2,
+    "anamorphicStreak": {
+      "enabled": true,
+      "intensity": 1.0,
+      "iterations": 7,
+      "knee": 0.0,
+      "stretch": 1.0,
+      "threshold": 0.800000011920929,
+      "tintB": 1.0,
+      "tintG": 0.6499999761581421,
+      "tintR": 0.550000011920929
+    },
     "attractorLines": {
-      "attractorType": 2,
+      "attractorType": 0,
       "beta": 2.6670000553131104,
       "blendIntensity": 1.0,
       "blendMode": 2,
+      "chuaAlpha": 15.600000381469727,
+      "chuaGamma": 28.0,
+      "chuaM0": -1.1430000066757202,
+      "chuaM1": -0.7139999866485596,
       "dadrasA": 3.0,
       "dadrasB": 2.700000047683716,
       "dadrasC": 1.7000000476837158,
       "dadrasD": 2.0,
       "dadrasE": 9.0,
-      "decayHalfLife": 10.0,
+      "decayHalfLife": 1.0,
       "enabled": true,
       "focus": 5.0,
       "gradient": {
@@ -43,7 +60,7 @@
         "mode": 2
       },
       "intensity": 1.0,
-      "maxSpeed": 5.0,
+      "maxSpeed": 200.0,
       "numParticles": 16,
       "rho": 28.0,
       "rosslerC": 5.699999809265137,
@@ -57,18 +74,47 @@
       "speed": 0.05000000074505806,
       "steps": 4,
       "thomasB": 0.20800000429153442,
-      "viewScale": 0.05900000035762787,
+      "viewScale": 0.10000000149011612,
       "x": 0.5,
-      "y": 0.15000000596046448
+      "y": 0.5
+    },
+    "bloom": {
+      "enabled": true,
+      "intensity": 1.0,
+      "iterations": 5,
+      "knee": 1.0,
+      "threshold": 0.800000011920929
     },
     "blurScale": 1.0,
+    "chromaticAberration": {
+      "enabled": true,
+      "falloff": 0.5,
+      "offset": 0.0,
+      "samples": 24.0
+    },
     "clarity": 0.0,
+    "colorGrade": {
+      "brightness": 0.0,
+      "contrast": 1.0,
+      "enabled": true,
+      "highlightsOffset": 0.0,
+      "hueShift": 0.5,
+      "midtonesOffset": 0.0,
+      "saturation": 2.0,
+      "shadowsOffset": 0.0,
+      "temperature": -1.0
+    },
     "feedbackDesaturate": 0.05000000074505806,
     "feedbackFlow": {
       "flowAngle": 0.0,
       "scale": 1.0,
       "strength": 0.0,
       "threshold": 0.0010000000474974513
+    },
+    "flipBook": {
+      "enabled": true,
+      "fps": 12.0,
+      "jitter": 0.0
     },
     "flowField": {
       "cx": 0.5,
@@ -94,6 +140,65 @@
     },
     "gamma": 1.0,
     "halfLife": 0.5,
+    "infiniteZoom": {
+      "blendMode": 2,
+      "centerLissajous": {
+        "amplitude": 0.0,
+        "freqX1": 0.5,
+        "freqX2": 0.0,
+        "freqY1": 0.699999988079071,
+        "freqY2": 0.0,
+        "motionSpeed": 1.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 2.0899999141693115
+      },
+      "centerX": 0.5,
+      "centerY": 0.5,
+      "enabled": true,
+      "layerRotate": 0.0,
+      "layers": 3,
+      "offsetLissajous": {
+        "amplitude": 0.0,
+        "freqX1": 0.5,
+        "freqX2": 0.0,
+        "freqY1": 0.699999988079071,
+        "freqY2": 0.0,
+        "motionSpeed": 1.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 2.0899999141693115
+      },
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "parallaxStrength": 1.0,
+      "speed": -1.0,
+      "spiralAngle": -0.0872664600610733,
+      "spiralTwist": 0.0,
+      "warpFreq": 3.0,
+      "warpSpeed": 0.5,
+      "warpStrength": 0.0,
+      "warpType": 0,
+      "zoomDepth": 1.0
+    },
+    "kaleidoscope": {
+      "enabled": true,
+      "rotationSpeed": 0.0,
+      "segments": 12,
+      "smoothing": 0.0,
+      "twistAngle": 0.0
+    },
+    "kifs": {
+      "enabled": true,
+      "iterations": 1,
+      "octantFold": false,
+      "offsetX": 1.0,
+      "offsetY": 1.0,
+      "polarFold": false,
+      "polarFoldSegments": 6,
+      "polarFoldSmoothing": 0.0,
+      "rotationSpeed": 0.0,
+      "scale": 2.5,
+      "twistSpeed": 0.0
+    },
     "motionScale": 1.0,
     "proceduralWarp": {
       "warp": 0.0,
@@ -101,53 +206,72 @@
       "warpSpeed": 1.0
     },
     "transformOrder": [
-      "Attractor Lines"
+      "Accum Composite",
+      "Attractor Lines",
+      "KIFS",
+      "Kaleidoscope",
+      "Bloom",
+      "Anamorphic Streak",
+      "Chromatic Aberration",
+      "Color Grade",
+      "Infinite Zoom",
+      "Flip Book"
     ]
   },
-  "lfos": [
-    {
-      "enabled": false,
-      "rate": 0.10000000149011612,
-      "waveform": 0
-    },
-    {
-      "enabled": false,
-      "rate": 0.10000000149011612,
-      "waveform": 0
-    },
-    {
-      "enabled": false,
-      "rate": 0.10000000149011612,
-      "waveform": 0
-    },
-    {
-      "enabled": false,
-      "rate": 0.10000000149011612,
-      "waveform": 0
-    },
-    {
-      "enabled": false,
-      "rate": 0.10000000149011612,
-      "waveform": 0
-    },
-    {
-      "enabled": false,
-      "rate": 0.10000000149011612,
-      "waveform": 0
-    },
-    {
-      "enabled": false,
-      "rate": 0.10000000149011612,
-      "waveform": 0
-    },
-    {
-      "enabled": false,
-      "rate": 0.10000000149011612,
+  "lfos": {
+    "0": {
+      "enabled": true,
+      "phaseOffset": 0.0,
+      "rate": 0.0010000000474974513,
       "waveform": 0
     }
-  ],
+  },
+  "modBuses": {},
   "modulation": {
-    "routes": []
+    "routes": [
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "attractorLines.speed",
+        "source": 0
+      },
+      {
+        "amount": 0.3499999940395355,
+        "curve": 0,
+        "paramId": "attractorLines.rotationSpeedZ",
+        "source": 0
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "attractorLines.rotationSpeedX",
+        "source": 0
+      },
+      {
+        "amount": -0.44999998807907104,
+        "curve": 0,
+        "paramId": "attractorLines.rotationSpeedY",
+        "source": 0
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "chromaticAberration.offset",
+        "source": 0
+      },
+      {
+        "amount": 0.009999999776482582,
+        "curve": 0,
+        "paramId": "lfo1.rate",
+        "source": 0
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "colorGrade.hueShift",
+        "source": 4
+      }
+    ]
   },
   "name": "AIZAAWWAA"
 }

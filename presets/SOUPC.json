@@ -1,0 +1,337 @@
+{
+  "audio": {
+    "channelMode": 3
+  },
+  "drawableCount": 0,
+  "drawables": [],
+  "effects": {
+    "accumBlendIntensity": 1.0,
+    "accumBlendMode": 2,
+    "blurScale": 4.0,
+    "bokeh": {
+      "brightnessPower": 4.0,
+      "enabled": true,
+      "iterations": 64,
+      "radius": 0.019999999552965164,
+      "shape": 0,
+      "shapeAngle": 0.0,
+      "starInnerRadius": 0.4000000059604645,
+      "starPoints": 5
+    },
+    "chromaticAberration": {
+      "enabled": true,
+      "falloff": 1.0,
+      "offset": 0.0,
+      "samples": 3.0
+    },
+    "clarity": 0.5,
+    "colorGrade": {
+      "brightness": 0.0,
+      "contrast": 1.0,
+      "enabled": true,
+      "highlightsOffset": 0.0,
+      "hueShift": 0.5,
+      "midtonesOffset": 0.0,
+      "saturation": 1.0,
+      "shadowsOffset": 0.0,
+      "temperature": 0.0
+    },
+    "feedbackDesaturate": 0.20000000298023224,
+    "feedbackFlow": {
+      "flowAngle": 0.0,
+      "scale": 1.0,
+      "strength": 0.0,
+      "threshold": 0.0010000000474974513
+    },
+    "flowField": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "dxAngular": 0.0,
+      "dxAngularFreq": 2,
+      "dxBase": 0.0,
+      "dxRadial": -9.999999747378752e-05,
+      "dyAngular": 0.0,
+      "dyAngularFreq": 2,
+      "dyBase": 0.0,
+      "dyRadial": 0.0,
+      "rotAngular": 0.0,
+      "rotAngularFreq": 2,
+      "rotationSpeed": 0.3560471534729004,
+      "rotationSpeedRadial": -0.3141592741012573,
+      "sx": 1.0,
+      "sy": 1.0,
+      "zoomAngular": 0.0,
+      "zoomAngularFreq": 2,
+      "zoomBase": 1.0199999809265137,
+      "zoomRadial": -0.019999999552965164
+    },
+    "gamma": 0.5,
+    "halfLife": 2.0,
+    "infiniteZoom": {
+      "blendMode": 1,
+      "centerLissajous": {
+        "amplitude": 0.0,
+        "freqX1": 0.5,
+        "freqX2": 0.0,
+        "freqY1": 0.699999988079071,
+        "freqY2": 0.0,
+        "motionSpeed": 1.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 2.0899999141693115
+      },
+      "centerX": 0.5,
+      "centerY": 0.5,
+      "enabled": true,
+      "layerRotate": 3.141592502593994,
+      "layers": 2,
+      "offsetLissajous": {
+        "amplitude": 0.0,
+        "freqX1": 0.5,
+        "freqX2": 0.0,
+        "freqY1": 0.699999988079071,
+        "freqY2": 0.0,
+        "motionSpeed": 1.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 2.0899999141693115
+      },
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "parallaxStrength": 1.0,
+      "speed": -1.0,
+      "spiralAngle": -0.2617993950843811,
+      "spiralTwist": 0.0,
+      "warpFreq": 3.0,
+      "warpSpeed": 0.5,
+      "warpStrength": 0.0,
+      "warpType": 0,
+      "zoomDepth": 1.0
+    },
+    "kuwahara": {
+      "enabled": true,
+      "radius": 12.0
+    },
+    "motionScale": 1.0,
+    "physarum": {
+      "accumSenseBlend": 0.0,
+      "agentCount": 1000000,
+      "attractorCount": 2,
+      "blendMode": 2,
+      "boostIntensity": 2.5,
+      "boundsMode": 7,
+      "cauchyScale": 0.5,
+      "color": {
+        "gradientStopCount": 5,
+        "gradientStops": [
+          {
+            "color": {
+              "a": 255,
+              "b": 255,
+              "g": 255,
+              "r": 0
+            },
+            "position": 0.0
+          },
+          {
+            "color": {
+              "a": 255,
+              "b": 0,
+              "g": 0,
+              "r": 255
+            },
+            "position": 0.42816901206970215
+          },
+          {
+            "color": {
+              "a": 255,
+              "b": 244,
+              "g": 3,
+              "r": 0
+            },
+            "position": 0.6281690001487732
+          },
+          {
+            "color": {
+              "a": 255,
+              "b": 0,
+              "g": 255,
+              "r": 232
+            },
+            "position": 0.7577464580535889
+          },
+          {
+            "color": {
+              "a": 255,
+              "b": 255,
+              "g": 0,
+              "r": 255
+            },
+            "position": 1.0
+          }
+        ],
+        "mode": 2
+      },
+      "debugOverlay": false,
+      "decayHalfLife": 0.10000000149011612,
+      "densityResponse": 1.5,
+      "depositAmount": 0.1979999989271164,
+      "diffusionScale": 0,
+      "enabled": true,
+      "expScale": 1.0,
+      "gaussianVariance": 0.30000001192092896,
+      "gradientBoost": 3.0,
+      "gravityStrength": 0.0,
+      "levyAlpha": 0.10000000149011612,
+      "lissajous": {
+        "amplitude": 0.10000000149011612,
+        "freqX1": 0.05000000074505806,
+        "freqX2": 0.0,
+        "freqY1": 0.07999999821186066,
+        "freqY2": 0.0,
+        "motionSpeed": 6.283180236816406,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 3.4800000190734863
+      },
+      "orbitOffset": 0.0,
+      "repulsionStrength": 1.0,
+      "respawnMode": true,
+      "samplingExponent": 0.0,
+      "sensorAngle": 0.0,
+      "sensorDistance": 100.0,
+      "sensorDistanceVariance": 0.0,
+      "sprintFactor": 2.0,
+      "stepSize": 0.10000000149011612,
+      "turningAngle": 0.0,
+      "vectorSteering": false,
+      "walkMode": 1
+    },
+    "proceduralWarp": {
+      "warp": 0.0,
+      "warpScale": 1.0,
+      "warpSpeed": 1.0
+    },
+    "surfaceDepth": {
+      "depthMode": 1,
+      "enabled": true,
+      "fresnel": false,
+      "fresnelExponent": 2.0,
+      "fresnelIntensity": 2.0,
+      "heightPower": 0.5,
+      "heightScale": 0.5,
+      "intensity": 0.699999988079071,
+      "lightAngle": 0.7850000262260437,
+      "lightHeight": 0.5,
+      "lighting": false,
+      "reliefScale": 0.20000000298023224,
+      "shininess": 32.0,
+      "steps": 64,
+      "viewAngleX": 0.0,
+      "viewAngleY": -0.10000000149011612,
+      "viewLissajous": {
+        "amplitude": 0.0,
+        "freqX1": 0.5,
+        "freqX2": 0.0,
+        "freqY1": 0.699999988079071,
+        "freqY2": 0.0,
+        "motionSpeed": 1.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 2.0899999141693115
+      }
+    },
+    "transformOrder": [
+      "Accum Composite",
+      "Physarum",
+      "Bokeh",
+      "Kuwahara",
+      "Surface Depth",
+      "Infinite Zoom",
+      "Chromatic Aberration",
+      "Color Grade"
+    ]
+  },
+  "lfos": {
+    "0": {
+      "enabled": true,
+      "phaseOffset": 0.0,
+      "rate": 0.0010000000474974513,
+      "waveform": 0
+    }
+  },
+  "modBuses": {},
+  "modulation": {
+    "routes": [
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "colorGrade.hueShift",
+        "source": 4
+      },
+      {
+        "amount": 0.009999999776482582,
+        "curve": 0,
+        "paramId": "lfo1.rate",
+        "source": 0
+      },
+      {
+        "amount": -1.0,
+        "curve": 0,
+        "paramId": "physarum.sensorDistance",
+        "source": 12
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "physarum.sensorAngle",
+        "source": 1
+      },
+      {
+        "amount": -1.0,
+        "curve": 0,
+        "paramId": "physarum.repulsionStrength",
+        "source": 2
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "physarum.orbitOffset",
+        "source": 0
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "physarum.gravityStrength",
+        "source": 0
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "physarum.stepSize",
+        "source": 16
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "physarum.turningAngle",
+        "source": 1
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "chromaticAberration.offset",
+        "source": 3
+      },
+      {
+        "amount": -1.0,
+        "curve": 0,
+        "paramId": "flowField.zoomBase",
+        "source": 0
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "effects.blurScale",
+        "source": 0
+      }
+    ]
+  },
+  "name": "SOUPC"
+}

@@ -1,0 +1,341 @@
+{
+  "audio": {
+    "channelMode": 0
+  },
+  "drawableCount": 0,
+  "drawables": [],
+  "effects": {
+    "accumBlendIntensity": 1.0,
+    "accumBlendMode": 2,
+    "anamorphicStreak": {
+      "enabled": true,
+      "intensity": 1.0,
+      "iterations": 7,
+      "knee": 0.0,
+      "stretch": 1.0,
+      "threshold": 1.0,
+      "tintB": 1.0,
+      "tintG": 0.6499999761581421,
+      "tintR": 0.550000011920929
+    },
+    "bloom": {
+      "enabled": true,
+      "intensity": 1.0,
+      "iterations": 5,
+      "knee": 0.0,
+      "threshold": 1.0
+    },
+    "blurScale": 1.0,
+    "clarity": 0.0,
+    "colorGrade": {
+      "brightness": 0.0,
+      "contrast": 1.0,
+      "enabled": true,
+      "highlightsOffset": 0.0,
+      "hueShift": 0.5,
+      "midtonesOffset": 0.0,
+      "saturation": 1.0,
+      "shadowsOffset": 0.0,
+      "temperature": 0.0
+    },
+    "escherDroste": {
+      "center": {
+        "amplitude": 0.10000000149011612,
+        "freqX1": 0.5,
+        "freqX2": 0.0,
+        "freqY1": 0.699999988079071,
+        "freqY2": 0.0,
+        "motionSpeed": 0.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 2.0899999141693115
+      },
+      "enabled": true,
+      "innerRadius": 0.0,
+      "rotationOffset": 0.0,
+      "rotationSpeed": 0.0,
+      "scale": 1024.0,
+      "spiralStrength": 0.0,
+      "zoomSpeed": 0.0
+    },
+    "feedbackDesaturate": 0.05000000074505806,
+    "feedbackFlow": {
+      "flowAngle": 0.0,
+      "scale": 1.0,
+      "strength": 0.0,
+      "threshold": 0.0010000000474974513
+    },
+    "flowField": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "dxAngular": 0.0,
+      "dxAngularFreq": 2,
+      "dxBase": 0.0,
+      "dxRadial": 0.0,
+      "dyAngular": 0.0,
+      "dyAngularFreq": 2,
+      "dyBase": 0.0,
+      "dyRadial": 0.0,
+      "rotAngular": 0.0,
+      "rotAngularFreq": 2,
+      "rotationSpeed": 0.0,
+      "rotationSpeedRadial": 0.0,
+      "sx": 1.0,
+      "sy": 1.0,
+      "zoomAngular": 0.0,
+      "zoomAngularFreq": 2,
+      "zoomBase": 0.9950000047683716,
+      "zoomRadial": 0.0
+    },
+    "gamma": 1.0,
+    "halfLife": 0.5,
+    "infiniteZoom": {
+      "blendMode": 1,
+      "centerLissajous": {
+        "amplitude": 0.0,
+        "freqX1": 0.5,
+        "freqX2": 0.0,
+        "freqY1": 0.699999988079071,
+        "freqY2": 0.0,
+        "motionSpeed": 1.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 2.0899999141693115
+      },
+      "centerX": 0.5,
+      "centerY": 0.5,
+      "enabled": true,
+      "layerRotate": -1.570796251296997,
+      "layers": 8,
+      "offsetLissajous": {
+        "amplitude": 0.0,
+        "freqX1": 0.5,
+        "freqX2": 0.0,
+        "freqY1": 0.699999988079071,
+        "freqY2": 0.0,
+        "motionSpeed": 1.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 2.0899999141693115
+      },
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "parallaxStrength": 1.0,
+      "speed": -1.0,
+      "spiralAngle": 0.0,
+      "spiralTwist": -0.2617993950843811,
+      "warpFreq": 3.0,
+      "warpSpeed": 0.5,
+      "warpStrength": 0.10000000149011612,
+      "warpType": 1,
+      "zoomDepth": 1.0
+    },
+    "inkWash": {
+      "bleedRadius": 10.0,
+      "bleedStrength": 1.0,
+      "enabled": true,
+      "granulation": 1.0,
+      "softness": 0.0,
+      "strength": 2.0
+    },
+    "motionScale": 1.0,
+    "physarum": {
+      "accumSenseBlend": 0.0,
+      "agentCount": 5000000,
+      "attractorCount": 4,
+      "blendMode": 2,
+      "boostIntensity": 1.0,
+      "boundsMode": 2,
+      "cauchyScale": 0.5,
+      "color": {
+        "gradientStopCount": 3,
+        "gradientStops": [
+          {
+            "color": {
+              "a": 255,
+              "b": 255,
+              "g": 255,
+              "r": 0
+            },
+            "position": 0.0
+          },
+          {
+            "color": {
+              "a": 255,
+              "b": 125,
+              "g": 255,
+              "r": 254
+            },
+            "position": 0.4926108419895172
+          },
+          {
+            "color": {
+              "a": 255,
+              "b": 255,
+              "g": 0,
+              "r": 255
+            },
+            "position": 1.0
+          }
+        ],
+        "mode": 2
+      },
+      "debugOverlay": false,
+      "decayHalfLife": 0.25,
+      "densityResponse": 1.5,
+      "depositAmount": 0.05000000074505806,
+      "diffusionScale": 0,
+      "enabled": true,
+      "expScale": 1.0,
+      "gaussianVariance": 0.30000001192092896,
+      "gradientBoost": 3.0,
+      "gravityStrength": 1.0,
+      "levyAlpha": 0.10000000149011612,
+      "lissajous": {
+        "amplitude": 0.5,
+        "freqX1": 0.05000000074505806,
+        "freqX2": 0.0,
+        "freqY1": 0.07999999821186066,
+        "freqY2": 0.0,
+        "motionSpeed": 6.283180236816406,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 3.4800000190734863
+      },
+      "orbitOffset": 0.0,
+      "repulsionStrength": 0.0,
+      "respawnMode": false,
+      "samplingExponent": 10.0,
+      "sensorAngle": 3.141592502593994,
+      "sensorDistance": 50.0,
+      "sensorDistanceVariance": 20.0,
+      "sprintFactor": 2.0,
+      "stepSize": 0.10000000149011612,
+      "turningAngle": 3.141592502593994,
+      "vectorSteering": true,
+      "walkMode": 1
+    },
+    "pixelation": {
+      "cellCount": 256.0,
+      "ditherScale": 8.0,
+      "enabled": true,
+      "posterizeLevels": 16
+    },
+    "proceduralWarp": {
+      "warp": 0.0,
+      "warpScale": 1.0,
+      "warpSpeed": 1.0
+    },
+    "transformOrder": [
+      "Accum Composite",
+      "Physarum",
+      "Pixelation",
+      "Ink Wash",
+      "Escher Droste",
+      "Infinite Zoom",
+      "Color Grade",
+      "Bloom",
+      "Anamorphic Streak"
+    ]
+  },
+  "lfos": {
+    "0": {
+      "enabled": true,
+      "phaseOffset": 0.0,
+      "rate": 0.0010000000474974513,
+      "waveform": 0
+    },
+    "1": {
+      "enabled": true,
+      "phaseOffset": 0.0,
+      "rate": 0.0010000000474974513,
+      "waveform": 0
+    },
+    "2": {
+      "enabled": true,
+      "phaseOffset": 0.0,
+      "rate": 0.0010000000474974513,
+      "waveform": 0
+    }
+  },
+  "modBuses": {},
+  "modulation": {
+    "routes": [
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "colorGrade.hueShift",
+        "source": 4
+      },
+      {
+        "amount": 0.009999999776482582,
+        "curve": 0,
+        "paramId": "lfo1.rate",
+        "source": 0
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "physarum.stepSize",
+        "source": 0
+      },
+      {
+        "amount": 0.009999999776482582,
+        "curve": 0,
+        "paramId": "lfo2.rate",
+        "source": 1
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "physarum.orbitOffset",
+        "source": 0
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "physarum.sensorDistance",
+        "source": 4
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "physarum.sensorAngle",
+        "source": 5
+      },
+      {
+        "amount": 0.25,
+        "curve": 0,
+        "paramId": "escherDroste.zoomSpeed",
+        "source": 0
+      },
+      {
+        "amount": 0.009999999776482582,
+        "curve": 0,
+        "paramId": "lfo3.rate",
+        "source": 2
+      },
+      {
+        "amount": 0.25,
+        "curve": 0,
+        "paramId": "escherDroste.center.motionSpeed",
+        "source": 0
+      },
+      {
+        "amount": -0.10000000149011612,
+        "curve": 0,
+        "paramId": "escherDroste.rotationSpeed",
+        "source": 0
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "physarum.turningAngle",
+        "source": 6
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "infiniteZoom.spiralAngle",
+        "source": 6
+      }
+    ]
+  },
+  "name": "BLOOM"
+}

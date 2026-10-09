@@ -1,0 +1,319 @@
+{
+  "audio": {
+    "channelMode": 5
+  },
+  "drawableCount": 0,
+  "drawables": [],
+  "effects": {
+    "accumBlendIntensity": 1.0,
+    "accumBlendMode": 2,
+    "bloom": {
+      "enabled": true,
+      "intensity": 0.5,
+      "iterations": 5,
+      "knee": 0.5,
+      "threshold": 1.0
+    },
+    "blurScale": 1.0,
+    "bokeh": {
+      "brightnessPower": 4.0,
+      "enabled": true,
+      "iterations": 150,
+      "radius": 0.0,
+      "shape": 0,
+      "shapeAngle": 0.0,
+      "starInnerRadius": 0.4000000059604645,
+      "starPoints": 5
+    },
+    "chromaticAberration": {
+      "enabled": true,
+      "falloff": 1.0,
+      "offset": 0.0,
+      "samples": 3.0
+    },
+    "clarity": 0.0,
+    "colorGrade": {
+      "brightness": 0.0,
+      "contrast": 1.0,
+      "enabled": true,
+      "highlightsOffset": -0.5,
+      "hueShift": 0.5,
+      "midtonesOffset": -0.5,
+      "saturation": 1.0,
+      "shadowsOffset": 0.0,
+      "temperature": -1.0
+    },
+    "feedbackDesaturate": 0.05000000074505806,
+    "feedbackFlow": {
+      "flowAngle": 0.0,
+      "scale": 1.0,
+      "strength": 0.0,
+      "threshold": 0.0010000000474974513
+    },
+    "flowField": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "dxAngular": 0.0,
+      "dxAngularFreq": 2,
+      "dxBase": 0.0,
+      "dxRadial": 0.0,
+      "dyAngular": 0.0,
+      "dyAngularFreq": 2,
+      "dyBase": 0.0,
+      "dyRadial": 0.0,
+      "rotAngular": 0.0,
+      "rotAngularFreq": 2,
+      "rotationSpeed": 0.0,
+      "rotationSpeedRadial": 0.0,
+      "sx": 1.0,
+      "sy": 1.0,
+      "zoomAngular": 0.0,
+      "zoomAngularFreq": 2,
+      "zoomBase": 0.9800000190734863,
+      "zoomRadial": 0.019999999552965164
+    },
+    "gamma": 1.0,
+    "halfLife": 0.5,
+    "infiniteZoom": {
+      "blendMode": 1,
+      "centerLissajous": {
+        "amplitude": 0.0,
+        "freqX1": 0.5,
+        "freqX2": 0.5199999809265137,
+        "freqY1": 0.699999988079071,
+        "freqY2": 0.36000001430511475,
+        "motionSpeed": 0.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 2.0899999141693115
+      },
+      "centerX": 0.5,
+      "centerY": 0.5,
+      "enabled": true,
+      "layerRotate": 0.0,
+      "layers": 3,
+      "offsetLissajous": {
+        "amplitude": 0.0,
+        "freqX1": 0.5,
+        "freqX2": 1.190000057220459,
+        "freqY1": 0.699999988079071,
+        "freqY2": 0.9200000166893005,
+        "motionSpeed": 0.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 2.0899999141693115
+      },
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "parallaxStrength": 5.0,
+      "speed": -0.5,
+      "spiralAngle": 1.570796251296997,
+      "spiralTwist": 0.0,
+      "warpFreq": 10.0,
+      "warpSpeed": 0.5,
+      "warpStrength": 0.10000000149011612,
+      "warpType": 2,
+      "zoomDepth": 1.0
+    },
+    "inkWash": {
+      "bleedRadius": 10.0,
+      "bleedStrength": 1.0,
+      "enabled": true,
+      "granulation": 0.0,
+      "softness": 5.0,
+      "strength": 2.0
+    },
+    "motionScale": 1.0,
+    "physarum": {
+      "accumSenseBlend": 0.0,
+      "agentCount": 5000000,
+      "attractorCount": 8,
+      "blendMode": 2,
+      "boostIntensity": 1.0,
+      "boundsMode": 7,
+      "cauchyScale": 0.5,
+      "color": {
+        "gradientStopCount": 3,
+        "gradientStops": [
+          {
+            "color": {
+              "a": 255,
+              "b": 255,
+              "g": 255,
+              "r": 0
+            },
+            "position": 0.0
+          },
+          {
+            "color": {
+              "a": 255,
+              "b": 123,
+              "g": 255,
+              "r": 248
+            },
+            "position": 0.48275861144065857
+          },
+          {
+            "color": {
+              "a": 255,
+              "b": 255,
+              "g": 0,
+              "r": 255
+            },
+            "position": 1.0
+          }
+        ],
+        "mode": 2
+      },
+      "debugOverlay": false,
+      "decayHalfLife": 5.0,
+      "densityResponse": 1.5,
+      "depositAmount": 5.0,
+      "diffusionScale": 4,
+      "enabled": true,
+      "expScale": 1.0,
+      "gaussianVariance": 0.30000001192092896,
+      "gradientBoost": 3.0,
+      "gravityStrength": 1.0,
+      "levyAlpha": 0.10000000149011612,
+      "lissajous": {
+        "amplitude": 0.5,
+        "freqX1": 0.5,
+        "freqX2": 0.4300000071525574,
+        "freqY1": 0.23000000417232513,
+        "freqY2": 0.1899999976158142,
+        "motionSpeed": 0.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 3.4800000190734863
+      },
+      "orbitOffset": 1.0,
+      "repulsionStrength": 1.0,
+      "respawnMode": false,
+      "samplingExponent": 0.0,
+      "sensorAngle": 0.2617993950843811,
+      "sensorDistance": 10.0,
+      "sensorDistanceVariance": 0.0,
+      "sprintFactor": 2.0,
+      "stepSize": 1.5,
+      "turningAngle": 0.2617993950843811,
+      "vectorSteering": true,
+      "walkMode": 0
+    },
+    "proceduralWarp": {
+      "warp": 0.0,
+      "warpScale": 1.0,
+      "warpSpeed": 1.0
+    },
+    "surfaceDepth": {
+      "depthMode": 2,
+      "enabled": true,
+      "fresnel": true,
+      "fresnelExponent": 2.0,
+      "fresnelIntensity": 2.0,
+      "heightPower": 0.5,
+      "heightScale": 0.5,
+      "intensity": 0.699999988079071,
+      "lightAngle": 0.7850000262260437,
+      "lightHeight": 0.5,
+      "lighting": true,
+      "reliefScale": 0.20000000298023224,
+      "shininess": 32.0,
+      "steps": 64,
+      "viewAngleX": 0.0,
+      "viewAngleY": -1.0,
+      "viewLissajous": {
+        "amplitude": 0.0,
+        "freqX1": 0.5,
+        "freqX2": 0.8500000238418579,
+        "freqY1": 0.699999988079071,
+        "freqY2": 0.5400000214576721,
+        "motionSpeed": 0.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 2.0899999141693115
+      }
+    },
+    "transformOrder": [
+      "Accum Composite",
+      "Physarum",
+      "Color Grade",
+      "Infinite Zoom",
+      "Bokeh",
+      "Surface Depth",
+      "Bloom",
+      "Chromatic Aberration",
+      "Ink Wash"
+    ]
+  },
+  "lfos": {
+    "0": {
+      "enabled": true,
+      "phaseOffset": 0.7853981256484985,
+      "rate": 0.0010000000474974513,
+      "waveform": 0
+    },
+    "1": {
+      "enabled": true,
+      "phaseOffset": 1.570796251296997,
+      "rate": 0.0010000000474974513,
+      "waveform": 0
+    },
+    "2": {
+      "enabled": true,
+      "phaseOffset": 0.0,
+      "rate": 0.0010000000474974513,
+      "waveform": 0
+    }
+  },
+  "modBuses": {},
+  "modulation": {
+    "routes": [
+      {
+        "amount": 0.004999999888241291,
+        "curve": 0,
+        "paramId": "lfo3.rate",
+        "source": 0
+      },
+      {
+        "amount": 0.10000000149011612,
+        "curve": 0,
+        "paramId": "bokeh.radius",
+        "source": 0
+      },
+      {
+        "amount": 0.05000000074505806,
+        "curve": 0,
+        "paramId": "physarum.lissajous.motionSpeed",
+        "source": 0
+      },
+      {
+        "amount": 0.0024999999441206455,
+        "curve": 0,
+        "paramId": "lfo1.rate",
+        "source": 0
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "colorGrade.hueShift",
+        "source": 4
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "physarum.stepSize",
+        "source": 0
+      },
+      {
+        "amount": 0.009999999776482582,
+        "curve": 0,
+        "paramId": "lfo2.rate",
+        "source": 0
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "chromaticAberration.offset",
+        "source": 0
+      }
+    ]
+  },
+  "name": "EOR"
+}

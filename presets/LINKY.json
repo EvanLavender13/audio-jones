@@ -9,18 +9,37 @@
     "accumBlendMode": 2,
     "bilateral": {
       "enabled": true,
-      "rangeSigma": 0.5,
+      "rangeSigma": 0.009999999776482582,
       "spatialSigma": 10.0
     },
     "bloom": {
       "enabled": true,
       "intensity": 0.5,
       "iterations": 5,
-      "knee": 0.5,
+      "knee": 0.0,
       "threshold": 0.800000011920929
     },
     "blurScale": 0.0,
     "clarity": 0.0,
+    "crt": {
+      "curvatureAmount": 0.10000000149011612,
+      "curvatureEnabled": true,
+      "enabled": true,
+      "maskBorder": 1.0,
+      "maskIntensity": 0.0,
+      "maskMode": 0,
+      "maskSize": 2.0,
+      "pulseEnabled": false,
+      "pulseIntensity": 0.029999999329447746,
+      "pulseSpeed": 20.0,
+      "pulseWidth": 60.0,
+      "scanlineBrightBoost": 1.0,
+      "scanlineIntensity": 0.30000001192092896,
+      "scanlineSharpness": 1.5,
+      "scanlineSpacing": 2.0,
+      "vignetteEnabled": true,
+      "vignetteExponent": 0.5
+    },
     "feedbackDesaturate": 0.0,
     "feedbackFlow": {
       "flowAngle": 0.0,
@@ -51,6 +70,54 @@
       "zoomRadial": 0.0
     },
     "gamma": 1.0,
+    "glitch": {
+      "aberration": 0.0,
+      "analogIntensity": 0.0,
+      "blockMaskEnabled": false,
+      "blockMaskIntensity": 1.0,
+      "blockMaskMaxSize": 10,
+      "blockMaskMinSize": 1,
+      "blockMaskTintB": 0.5,
+      "blockMaskTintG": 0.0,
+      "blockMaskTintR": 1.0,
+      "blockMultiplyControl": 1.0,
+      "blockMultiplyEnabled": false,
+      "blockMultiplyIntensity": 0.0,
+      "blockMultiplyIterations": 8,
+      "blockMultiplySize": 4.0,
+      "blockOffset": 0.5,
+      "blockThreshold": 0.0,
+      "colSliceBurstFreq": 4.0,
+      "colSliceBurstPower": 7.0,
+      "colSliceEnabled": false,
+      "colSliceIntensity": 0.10000000149011612,
+      "colSliceRows": 32.0,
+      "colorDriftIntensity": 2.0,
+      "datamoshBands": 32.0,
+      "datamoshEnabled": true,
+      "datamoshIntensity": 0.0,
+      "datamoshMax": 128.0,
+      "datamoshMin": 32.0,
+      "datamoshSpeed": 1.0,
+      "diagonalBandCount": 8.0,
+      "diagonalBandDisplace": 0.019999999552965164,
+      "diagonalBandSpeed": 1.0,
+      "diagonalBandsEnabled": false,
+      "enabled": true,
+      "noiseAmount": 0.0,
+      "rowSliceBurstFreq": 4.0,
+      "rowSliceBurstPower": 7.0,
+      "rowSliceColumns": 32.0,
+      "rowSliceEnabled": false,
+      "rowSliceIntensity": 0.10000000149011612,
+      "scanlineAmount": 0.10000000149011612,
+      "scanlineNoiseIntensity": 0.0,
+      "temporalJitterAmount": 0.019999999552965164,
+      "temporalJitterEnabled": false,
+      "temporalJitterGate": 0.03999999910593033,
+      "trackingBarIntensity": 0.0,
+      "vhsEnabled": true
+    },
     "glyphField": {
       "bandStrength": 0.0,
       "baseBright": 0.0,
@@ -103,8 +170,8 @@
       "centerX": 0.5,
       "centerY": 0.5,
       "enabled": true,
-      "layerRotate": 0.7853981256484985,
-      "layers": 4,
+      "layerRotate": 2.356194496154785,
+      "layers": 8,
       "offsetLissajous": {
         "amplitude": 0.5,
         "freqX1": 0.5,
@@ -118,13 +185,13 @@
       "offsetX": 0.0,
       "offsetY": 0.0,
       "parallaxStrength": 1.0,
-      "speed": -0.20000000298023224,
-      "spiralAngle": 0.7853981256484985,
+      "speed": -0.5,
+      "spiralAngle": -3.141592502593994,
       "spiralTwist": 0.0,
       "warpFreq": 1.0,
       "warpSpeed": 0.10000000149011612,
       "warpStrength": 1.0,
-      "warpType": 1,
+      "warpType": 2,
       "zoomDepth": 5.0
     },
     "motionScale": 1.0,
@@ -213,14 +280,22 @@
       "Glyph Field",
       "Physarum",
       "Infinite Zoom",
+      "Bilateral",
       "Bloom",
-      "Bilateral"
+      "Glitch",
+      "CRT"
     ]
   },
   "lfos": {},
   "modBuses": {},
   "modulation": {
     "routes": [
+      {
+        "amount": 0.10000000149011612,
+        "curve": 0,
+        "paramId": "crt.maskIntensity",
+        "source": 0
+      },
       {
         "amount": 1.0,
         "curve": 0,
@@ -242,7 +317,13 @@
       {
         "amount": 1.0,
         "curve": 0,
-        "paramId": "glyphField.charSpeed",
+        "paramId": "crt.maskSize",
+        "source": 0
+      },
+      {
+        "amount": 0.15000000596046448,
+        "curve": 0,
+        "paramId": "glitch.blockThreshold",
         "source": 0
       },
       {
@@ -270,9 +351,33 @@
         "source": 0
       },
       {
+        "amount": 0.10000000149011612,
+        "curve": 0,
+        "paramId": "glitch.datamoshIntensity",
+        "source": 0
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "glyphField.charSpeed",
+        "source": 0
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "glitch.aberration",
+        "source": 0
+      },
+      {
         "amount": 1.0,
         "curve": 0,
         "paramId": "physarum.stepSize",
+        "source": 0
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "glitch.blockMultiplyIntensity",
         "source": 0
       }
     ]

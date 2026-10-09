@@ -1,0 +1,212 @@
+{
+  "audio": {
+    "channelMode": 5
+  },
+  "drawableCount": 0,
+  "drawables": [],
+  "effects": {
+    "accumBlendIntensity": 1.0,
+    "accumBlendMode": 2,
+    "bloom": {
+      "enabled": true,
+      "intensity": 0.5,
+      "iterations": 5,
+      "knee": 0.5,
+      "threshold": 1.0
+    },
+    "blurScale": 1.0,
+    "chromaticAberration": {
+      "enabled": true,
+      "falloff": 0.5,
+      "offset": 0.0,
+      "samples": 3.0
+    },
+    "clarity": 0.0,
+    "colorGrade": {
+      "brightness": 0.0,
+      "contrast": 1.0,
+      "enabled": true,
+      "highlightsOffset": 0.0,
+      "hueShift": 0.5,
+      "midtonesOffset": 0.0,
+      "saturation": 1.0,
+      "shadowsOffset": 0.0,
+      "temperature": 0.0
+    },
+    "feedbackDesaturate": 0.05000000074505806,
+    "feedbackFlow": {
+      "flowAngle": 0.0,
+      "scale": 1.0,
+      "strength": 0.0,
+      "threshold": 0.0010000000474974513
+    },
+    "flowField": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "dxAngular": 0.0,
+      "dxAngularFreq": 2,
+      "dxBase": 0.0,
+      "dxRadial": 0.0,
+      "dyAngular": 0.0,
+      "dyAngularFreq": 2,
+      "dyBase": 0.0,
+      "dyRadial": 0.0,
+      "rotAngular": 0.0,
+      "rotAngularFreq": 2,
+      "rotationSpeed": 0.0,
+      "rotationSpeedRadial": 0.0,
+      "sx": 1.0,
+      "sy": 1.0,
+      "zoomAngular": 0.0,
+      "zoomAngularFreq": 2,
+      "zoomBase": 0.9950000047683716,
+      "zoomRadial": 0.0
+    },
+    "gamma": 1.0,
+    "halfLife": 0.5,
+    "kuwahara": {
+      "enabled": true,
+      "radius": 12.0
+    },
+    "motionScale": 1.0,
+    "proceduralWarp": {
+      "warp": 0.0,
+      "warpScale": 1.0,
+      "warpSpeed": 1.0
+    },
+    "rippleTank": {
+      "baseFreq": 55.0,
+      "blendIntensity": 1.0,
+      "blendMode": 2,
+      "boundaries": false,
+      "chromaSpread": 0.029999999329447746,
+      "colorMode": 1,
+      "contourCount": 5,
+      "curve": 3.0,
+      "decayHalfLife": 0.5,
+      "diffusionScale": 8,
+      "enabled": true,
+      "falloffStrength": 0.0,
+      "falloffType": 3,
+      "gain": 10.0,
+      "gradient": {
+        "mode": 3,
+        "paletteAB": 0.5,
+        "paletteAG": 0.5,
+        "paletteAR": 0.5,
+        "paletteBB": 0.5,
+        "paletteBG": 0.5,
+        "paletteBR": 0.5,
+        "paletteCB": 1.0,
+        "paletteCG": 1.0,
+        "paletteCR": 1.0,
+        "paletteDB": 0.6700000166893005,
+        "paletteDG": 0.33000001311302185,
+        "paletteDR": 0.0
+      },
+      "layers": 16,
+      "lissajous": {
+        "amplitude": 0.5,
+        "freqX1": 0.5,
+        "freqX2": 0.9399999976158142,
+        "freqY1": 0.699999988079071,
+        "freqY2": 0.44999998807907104,
+        "motionSpeed": 0.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 2.0899999141693115
+      },
+      "maxFreq": 14000.0,
+      "reflectionGain": 0.5,
+      "sourceCount": 3,
+      "spatialScale": 0.10000000149011612,
+      "visualGain": 5.0,
+      "visualMode": 1,
+      "waveFreq": 30.0,
+      "waveScale": 50.0,
+      "waveShape": 0,
+      "waveSource": 2,
+      "waveSpeed": 0.0
+    },
+    "surfaceDepth": {
+      "depthMode": 2,
+      "enabled": true,
+      "fresnel": false,
+      "fresnelExponent": 10.0,
+      "fresnelIntensity": 3.0,
+      "heightPower": 3.0,
+      "heightScale": 0.5,
+      "intensity": 1.0,
+      "lightAngle": 0.7850000262260437,
+      "lightHeight": 2.0,
+      "lighting": false,
+      "reliefScale": 1.0,
+      "shininess": 128.0,
+      "steps": 64,
+      "viewAngleX": 0.0,
+      "viewAngleY": 0.0,
+      "viewLissajous": {
+        "amplitude": 0.10000000149011612,
+        "freqX1": 0.5,
+        "freqX2": 0.0,
+        "freqY1": 0.699999988079071,
+        "freqY2": 0.0,
+        "motionSpeed": 0.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 2.0899999141693115
+      }
+    },
+    "transformOrder": [
+      "Accum Composite",
+      "Ripple Tank",
+      "Bloom",
+      "Surface Depth",
+      "Color Grade",
+      "Chromatic Aberration",
+      "Kuwahara"
+    ]
+  },
+  "lfos": {
+    "0": {
+      "enabled": true,
+      "phaseOffset": 0.0,
+      "rate": 0.0010000000474974513,
+      "waveform": 0
+    }
+  },
+  "modBuses": {},
+  "modulation": {
+    "routes": [
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "chromaticAberration.offset",
+        "source": 0
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "colorGrade.hueShift",
+        "source": 4
+      },
+      {
+        "amount": 0.009999999776482582,
+        "curve": 0,
+        "paramId": "lfo1.rate",
+        "source": 0
+      },
+      {
+        "amount": 0.10000000149011612,
+        "curve": 0,
+        "paramId": "surfaceDepth.viewLissajous.motionSpeed",
+        "source": 0
+      },
+      {
+        "amount": 0.25,
+        "curve": 0,
+        "paramId": "rippleTank.lissajous.motionSpeed",
+        "source": 0
+      }
+    ]
+  },
+  "name": "FARAWHOM"
+}
