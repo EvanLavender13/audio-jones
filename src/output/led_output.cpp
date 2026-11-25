@@ -41,16 +41,6 @@ typedef struct {
   int h;
 } CropRect;
 
-static float ClampFloat(float v, float lo, float hi) {
-  if (v < lo) {
-    return lo;
-  }
-  if (v > hi) {
-    return hi;
-  }
-  return v;
-}
-
 static CropRect ComputeCrop(int srcW, int srcH, int ledW, int ledH) {
   CropRect crop;
   crop.w = LedOutputClampInt(srcH * ledW / ledH, 1, srcW);
@@ -153,13 +143,14 @@ static void BuildLut(LedOutput *led) {
     return;
   }
   const float gamma =
-      ClampFloat(gammaRaw, LED_OUTPUT_GAMMA_MIN, LED_OUTPUT_GAMMA_MAX);
-  const float brightness = ClampFloat(brightnessRaw, LED_OUTPUT_BRIGHTNESS_MIN,
-                                      LED_OUTPUT_BRIGHTNESS_MAX);
+      fminf(fmaxf(gammaRaw, LED_OUTPUT_GAMMA_MIN), LED_OUTPUT_GAMMA_MAX);
+  const float brightness =
+      fminf(fmaxf(brightnessRaw, LED_OUTPUT_BRIGHTNESS_MIN),
+            LED_OUTPUT_BRIGHTNESS_MAX);
   for (int v = 0; v < 256; v++) {
     const float norm = static_cast<float>(v) / 255.0f;
     const float out = roundf(255.0f * brightness * powf(norm, gamma));
-    led->lut[v] = static_cast<unsigned char>(ClampFloat(out, 0.0f, 255.0f));
+    led->lut[v] = static_cast<unsigned char>(out);
   }
   led->lutGamma = gammaRaw;
   led->lutBrightness = brightnessRaw;
