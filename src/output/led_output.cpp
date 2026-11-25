@@ -2,6 +2,7 @@
 #include "config/led_output_config.h"
 #include "output/udp_sender.h"
 #include "raylib.h"
+#include "rlgl.h"
 #include <math.h>
 #include <stdlib.h>
 #include <string.h>
@@ -257,13 +258,15 @@ void LedOutputProcess(LedOutput *led, const Texture2D &finalFrame) {
 
   DrawChain(led, finalFrame);
 
-  const Image readback = LoadImageFromTexture(led->target.texture);
-  if (readback.data == NULL) {
+  // LoadImageFromTexture logs at INFO on every call
+  void *readback = rlReadTexturePixels(led->target.texture.id, ledW, ledH,
+                                       led->target.texture.format);
+  if (readback == NULL) {
     return;
   }
   BuildLut(led);
-  PackFrame(led, static_cast<const unsigned char *>(readback.data));
-  UnloadImage(readback);
+  PackFrame(led, static_cast<const unsigned char *>(readback));
+  MemFree(readback);
 
   UpdateTexture(led->preview, led->frameBytes);
 
