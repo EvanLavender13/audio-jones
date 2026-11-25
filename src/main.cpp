@@ -12,7 +12,9 @@
 #include "automation/modulation_engine.h"
 #include "automation/param_registry.h"
 #include "config/app_configs.h"
+#include "config/app_settings.h"
 #include "config/constants.h"
+#include "output/led_output.h"
 #include "render/drawable.h"
 #include "render/post_effect.h"
 #include "render/profiler.h"
@@ -44,11 +46,16 @@ typedef struct AppContext {
   ModBusState modBusStates[NUM_MOD_BUSES];
   ModBusConfig modBusConfigs[NUM_MOD_BUSES];
   Profiler profiler;
+  AppSettings settings;
+  LedOutput *ledOutput;
 } AppContext;
 
 static void AppContextUninit(AppContext *ctx) {
   if (ctx == NULL) {
     return;
+  }
+  if (ctx->ledOutput != NULL) {
+    LedOutputUninit(ctx->ledOutput);
   }
   if (ctx->capture != NULL) {
     AudioCaptureStop(ctx->capture);
@@ -192,6 +199,10 @@ static AppContext *AppContextInit(int screenW, int screenH,
 
   ProfilerInit(&ctx->profiler);
 
+  ctx->settings = AppSettings{};
+  AppSettingsLoad(&ctx->settings, APP_SETTINGS_PATH);
+  INIT_OR_FAIL(ctx->ledOutput, LedOutputInit(&ctx->settings.ledOutput));
+
   return ctx;
 }
 
@@ -331,11 +342,11 @@ int main(void) {
         .accumTexture = ctx->postEffect->outputTexture.texture,
         .postEffect = ctx->postEffect};
 
-    RenderPipelineExecute(ctx->postEffect, &ctx->drawableState, ctx->drawables,
-                          ctx->drawableCount, &renderCtx, deltaTime,
-                          ctx->analysis.fft.magnitude,
-                          ctx->analysis.waveformHistory,
-                          ctx->analysis.waveformWriteIndex, &ctx->profiler);
+    RenderPipelineExecute(
+        ctx->postEffect, &ctx->drawableState, ctx->drawables,
+        ctx->drawableCount, &renderCtx, deltaTime, ctx->analysis.fft.magnitude,
+        ctx->analysis.waveformHistory, ctx->analysis.waveformWriteIndex,
+        &ctx->profiler, ctx->ledOutput);
 
     AppConfigs configs = {.drawables = ctx->drawables,
                           .drawableCount = &ctx->drawableCount,
@@ -369,6 +380,9 @@ int main(void) {
       ImGuiDrawLFOPanel(ctx->modLFOConfigs, ctx->modLFOs, &ctx->modSources);
       ImGuiDrawBusPanel(ctx->modBusConfigs, ctx->modBusStates,
                         &ctx->modSources);
+      if (ImGuiDrawLedPanel(&ctx->settings.ledOutput, ctx->ledOutput)) {
+        AppSettingsSave(&ctx->settings, APP_SETTINGS_PATH);
+      }
       ImGuiDrawPresetPanel(&configs);
       rlImGuiEnd();
     } else {

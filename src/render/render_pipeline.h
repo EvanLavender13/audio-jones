@@ -9,6 +9,7 @@
 typedef struct PostEffect PostEffect;
 typedef struct DrawableState DrawableState;
 typedef struct Drawable Drawable;
+typedef struct LedOutput LedOutput;
 
 // Renders all drawables at configured opacity
 void RenderPipelineDrawablesFull(const PostEffect *pe, DrawableState *state,
@@ -21,7 +22,7 @@ void RenderPipelineExecute(PostEffect *pe, DrawableState *state,
                            RenderContext *renderCtx, float deltaTime,
                            const float *fftMagnitude,
                            const float *waveformHistory, int waveformWriteIndex,
-                           Profiler *profiler);
+                           Profiler *profiler, LedOutput *ledOutput);
 
 // Apply feedback stage effects (voronoi, feedback, blur)
 // Updates accumTexture with processed frame
@@ -31,6 +32,6 @@ void RenderPipelineApplyFeedback(PostEffect *pe, float deltaTime,
 // Apply output stage effects and draw to screen
 // Applies trail boost, transforms, FXAA, gamma
 void RenderPipelineApplyOutput(PostEffect *pe, uint64_t globalTick,
-                               float deltaTime);
+                               float deltaTime, LedOutput *ledOutput);
 
 #endif // RENDER_PIPELINE_H

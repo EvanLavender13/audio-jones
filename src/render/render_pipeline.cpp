@@ -4,6 +4,7 @@
 #include "blend_compositor.h"
 #include "config/effect_descriptor.h"
 #include "drawable.h"
+#include "output/led_output.h"
 #include "post_effect.h"
 #include "raylib.h"
 #include "render_utils.h"
@@ -214,7 +215,7 @@ void RenderPipelineExecute(PostEffect *pe, DrawableState *state,
                            RenderContext *renderCtx, float deltaTime,
                            const float *fftMagnitude,
                            const float *waveformHistory, int waveformWriteIndex,
-                           Profiler *profiler) {
+                           Profiler *profiler, LedOutput *ledOutput) {
   ProfilerFrameBegin(profiler);
 
   // Upload waveform texture before simulations consume it
@@ -249,14 +250,14 @@ void RenderPipelineExecute(PostEffect *pe, DrawableState *state,
   ProfilerBeginZone(profiler, ZONE_OUTPUT);
   BeginDrawing();
   ClearBackground(BLACK);
-  RenderPipelineApplyOutput(pe, DrawableGetTick(state), deltaTime);
+  RenderPipelineApplyOutput(pe, DrawableGetTick(state), deltaTime, ledOutput);
   ProfilerEndZone(profiler, ZONE_OUTPUT);
 
   ProfilerFrameEnd(profiler);
 }
 
 void RenderPipelineApplyOutput(PostEffect *pe, uint64_t globalTick,
-                               float deltaTime) {
+                               float deltaTime, LedOutput *ledOutput) {
   (void)deltaTime; // reserved for time-based output effects
   // Compute Lissajous animation time
   const float t = (float)globalTick * 0.016f;
@@ -326,6 +327,9 @@ void RenderPipelineApplyOutput(PostEffect *pe, uint64_t globalTick,
   writeIdx = 1 - writeIdx;
 
   RenderPass(pe, src, &pe->pingPong[writeIdx], pe->gammaShader, SetupGamma);
+  if (ledOutput != NULL) {
+    LedOutputProcess(ledOutput, pe->pingPong[writeIdx].texture);
+  }
   RenderUtilsDrawFullscreenQuad(pe->pingPong[writeIdx].texture, pe->screenWidth,
                                 pe->screenHeight);
 }

@@ -19,6 +19,8 @@ struct LFOConfig;
 struct LFOState;
 struct ModBusConfig;
 struct ModBusState;
+struct LedOutputConfig;
+typedef struct LedOutput LedOutput;
 
 // Call once after rlImGuiSetup() - applies Neon Eclipse synthwave theme
 void ImGuiApplyNeonTheme(void);
@@ -81,5 +83,6 @@ void ImGuiDrawLFOPanel(LFOConfig *configs, const LFOState *states,
                        const ModSources *sources);
 void ImGuiDrawBusPanel(ModBusConfig *configs, const ModBusState *states,
                        const ModSources *sources);
+bool ImGuiDrawLedPanel(LedOutputConfig *cfg, const LedOutput *led);
 
 #endif // IMGUI_PANELS_H

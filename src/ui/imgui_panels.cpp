@@ -103,11 +103,11 @@ void ImGuiApplyNeonTheme(void) {
   colors[ImGuiCol_TabHovered] =
       ImVec4(Theme::ACCENT_CYAN_DIM.x, Theme::ACCENT_CYAN_DIM.y,
              Theme::ACCENT_CYAN_DIM.z, 0.50f);
-  colors[ImGuiCol_TabActive] =
+  colors[ImGuiCol_TabSelected] =
       ImVec4(Theme::ACCENT_CYAN_DIM.x, Theme::ACCENT_CYAN_DIM.y,
              Theme::ACCENT_CYAN_DIM.z, 0.35f);
-  colors[ImGuiCol_TabUnfocused] = Theme::BG_VOID;
-  colors[ImGuiCol_TabUnfocusedActive] = Theme::BG_MID;
+  colors[ImGuiCol_TabDimmed] = Theme::BG_VOID;
+  colors[ImGuiCol_TabDimmedSelected] = Theme::BG_MID;
 
   // Docking
   colors[ImGuiCol_DockingPreview] = ImVec4(

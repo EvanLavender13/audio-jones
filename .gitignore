@@ -2,3 +2,4 @@ build/
 .claude/settings.local.json
 ATTRIBUTIONS.md
 tidy.log
+audiojones_settings.json

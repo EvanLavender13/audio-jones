@@ -87,6 +87,7 @@ file(GLOB CONFIG_SOURCES     CONFIGURE_DEPENDS "src/config/*.cpp")
 file(GLOB SIMULATION_SOURCES CONFIGURE_DEPENDS "src/simulation/*.cpp")
 file(GLOB IMGUI_UI_SOURCES   CONFIGURE_DEPENDS "src/ui/*.cpp")
 file(GLOB EFFECTS_SOURCES    CONFIGURE_DEPENDS "src/effects/*.cpp")
+file(GLOB OUTPUT_SOURCES     CONFIGURE_DEPENDS "src/output/*.cpp")
 
 # Main executable
 add_executable(AudioJones
@@ -99,8 +100,9 @@ add_executable(AudioJones
     ${CONFIG_SOURCES}
     ${IMGUI_UI_SOURCES}
     ${EFFECTS_SOURCES}
+    ${OUTPUT_SOURCES}
 )
-target_link_libraries(AudioJones PRIVATE raylib rlImGui nlohmann_json::nlohmann_json kissfft)
+target_link_libraries(AudioJones PRIVATE raylib rlImGui nlohmann_json::nlohmann_json kissfft ws2_32)
 
 # Include src/ for domain-based includes (e.g., #include "audio/audio.h")
 target_include_directories(AudioJones PRIVATE ${CMAKE_SOURCE_DIR}/src)
