@@ -29,7 +29,7 @@ void LedOutputProcess(LedOutput *led, const Texture2D &finalFrame);
 // Current status for the UI
 LedOutputStatus LedOutputGetStatus(const LedOutput *led);
 
-// Preview of the bytes last sent; id 0 until the first enabled frame
+// Simulated LED look of the last frame; id 0 until the first enabled frame
 Texture2D LedOutputGetPreview(const LedOutput *led);
 
 #endif // LED_OUTPUT_H

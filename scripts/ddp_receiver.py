@@ -4,6 +4,10 @@ Listens for DDP (Distributed Display Protocol) packets over UDP and shows each
 pushed frame as a scaled grid of pixels, so the AudioJones LED output can be
 verified without hardware.
 
+LEDs emit light in proportion to the byte value and monitors do not, so by
+default the window undoes the monitor's gamma to show how the LEDs will look.
+Pass --raw to show the received bytes unmodified.
+
 Run with Windows Python, not from WSL, so it shares localhost with AudioJones:
     python.exe scripts/ddp_receiver.py --width 16 --height 16
 """
@@ -20,6 +24,7 @@ PUSH_FLAG = 0x01
 POLL_MS = 5
 STATS_MS = 1000
 RECV_SIZE = 65536
+DISPLAY_GAMMA = 2.2
 
 
 def parse_args():
@@ -32,6 +37,11 @@ def parse_args():
     parser.add_argument("--width", type=int, default=16, help="frame width in pixels (default 16)")
     parser.add_argument("--height", type=int, default=16, help="frame height in pixels (default 16)")
     parser.add_argument("--scale", type=int, default=24, help="window pixels per LED (default 24)")
+    parser.add_argument(
+        "--raw",
+        action="store_true",
+        help="show received bytes unmodified (default simulates the LED look)",
+    )
     return parser.parse_args()
 
 
@@ -43,6 +53,10 @@ class Receiver:
         self.scale = args.scale
         self.frameSize = self.width * self.height * 3
         self.frame = bytearray(self.frameSize)
+        if args.raw:
+            self.lut = list(range(256))
+        else:
+            self.lut = [round(255 * (v / 255) ** (1 / DISPLAY_GAMMA)) for v in range(256)]
 
         self.sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
         self.sock.bind(("0.0.0.0", args.port))
@@ -94,6 +108,7 @@ class Receiver:
 
     def draw(self, f):
         rows = []
+        f = bytes(self.lut[b] for b in f)
         for y in range(self.height):
             base = y * self.width * 3
             row = " ".join(

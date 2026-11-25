@@ -8,6 +8,8 @@
 #include <string.h>
 
 #define LED_CHAIN_MAX 16
+// Monitor response the preview compensates for; LEDs emit linearly
+#define LED_PREVIEW_DISPLAY_GAMMA 2.2f
 
 struct LedOutput {
   const LedOutputConfig *config; // owned by AppContext, outlives this struct
@@ -15,12 +17,14 @@ struct LedOutput {
   RenderTexture2D chain[LED_CHAIN_MAX];
   int chainCount;
   RenderTexture2D target; // ledWidth x ledHeight
-  Texture2D preview;      // R8G8B8, the bytes as sent; id 0 until first frame
+  Texture2D preview;      // R8G8B8, simulated LED look; id 0 until first frame
   int srcWidth;           // sizes the chain was built for
   int srcHeight;
   int ledWidth;
   int ledHeight;
   unsigned char frameBytes[LED_OUTPUT_SIZE_MAX * LED_OUTPUT_SIZE_MAX * 3];
+  unsigned char previewBytes[LED_OUTPUT_SIZE_MAX * LED_OUTPUT_SIZE_MAX * 3];
+  unsigned char previewLut[256];
   unsigned char lut[256];
   float lutGamma; // values the LUT was built from
   float lutBrightness;
@@ -90,8 +94,9 @@ static void RebuildChain(LedOutput *led, int srcW, int srcH, int ledW,
   led->target = LoadRenderTexture(ledW, ledH);
 
   memset(led->frameBytes, 0, sizeof(led->frameBytes));
+  memset(led->previewBytes, 0, sizeof(led->previewBytes));
   Image img = {};
-  img.data = led->frameBytes;
+  img.data = led->previewBytes;
   img.width = ledW;
   img.height = ledH;
   img.mipmaps = 1;
@@ -207,6 +212,23 @@ static void SendFrame(LedOutput *led) {
                     : LED_OUTPUT_STATUS_SOCKET_ERROR;
 }
 
+static void BuildPreviewLut(LedOutput *led) {
+  for (int v = 0; v < 256; v++) {
+    const float norm = static_cast<float>(v) / 255.0f;
+    const float out =
+        roundf(255.0f * powf(norm, 1.0f / LED_PREVIEW_DISPLAY_GAMMA));
+    led->previewLut[v] = static_cast<unsigned char>(out);
+  }
+}
+
+static void UpdatePreview(LedOutput *led) {
+  const int byteCount = led->ledWidth * led->ledHeight * 3;
+  for (int i = 0; i < byteCount; i++) {
+    led->previewBytes[i] = led->previewLut[led->frameBytes[i]];
+  }
+  UpdateTexture(led->preview, led->previewBytes);
+}
+
 LedOutput *LedOutputInit(const LedOutputConfig *config) {
   LedOutput *led = static_cast<LedOutput *>(calloc(1, sizeof(LedOutput)));
   if (led == NULL) {
@@ -217,6 +239,7 @@ LedOutput *LedOutputInit(const LedOutputConfig *config) {
   if (led->sender == NULL) {
     TraceLog(LOG_WARNING, "LED_OUTPUT: Failed to open UDP socket");
   }
+  BuildPreviewLut(led);
   led->lutGamma = -1.0f;
   led->lutBrightness = -1.0f;
   led->targetPort = -1;
@@ -268,7 +291,7 @@ void LedOutputProcess(LedOutput *led, const Texture2D &finalFrame) {
   PackFrame(led, static_cast<const unsigned char *>(readback));
   MemFree(readback);
 
-  UpdateTexture(led->preview, led->frameBytes);
+  UpdatePreview(led);
 
   SyncTarget(led);
   SendFrame(led);
