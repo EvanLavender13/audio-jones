@@ -1,0 +1,372 @@
+{
+  "audio": {
+    "channelMode": 0
+  },
+  "drawableCount": 0,
+  "drawables": [],
+  "effects": {
+    "accumBlendIntensity": 1.0,
+    "accumBlendMode": 2,
+    "bloom": {
+      "enabled": true,
+      "intensity": 0.0,
+      "iterations": 5,
+      "knee": 0.0,
+      "threshold": 0.800000011920929
+    },
+    "blurScale": 1.0,
+    "bokeh": {
+      "brightnessPower": 4.0,
+      "enabled": true,
+      "iterations": 150,
+      "radius": 0.0,
+      "shape": 0,
+      "shapeAngle": 0.0,
+      "starInnerRadius": 0.4000000059604645,
+      "starPoints": 5
+    },
+    "chromaticAberration": {
+      "enabled": true,
+      "falloff": 0.5,
+      "offset": 0.0,
+      "samples": 3.0
+    },
+    "clarity": 0.0,
+    "colorGrade": {
+      "brightness": 0.0,
+      "contrast": 1.0,
+      "enabled": true,
+      "highlightsOffset": 0.0,
+      "hueShift": 0.5,
+      "midtonesOffset": 0.0,
+      "saturation": 1.0,
+      "shadowsOffset": 0.0,
+      "temperature": -1.0
+    },
+    "feedbackDesaturate": 0.05000000074505806,
+    "feedbackFlow": {
+      "flowAngle": 0.0,
+      "scale": 1.0,
+      "strength": 0.0,
+      "threshold": 0.0010000000474974513
+    },
+    "flowField": {
+      "cx": 0.5,
+      "cy": 0.5,
+      "dxAngular": 0.0,
+      "dxAngularFreq": 2,
+      "dxBase": 0.0,
+      "dxRadial": 0.0,
+      "dyAngular": 0.0,
+      "dyAngularFreq": 2,
+      "dyBase": 0.0,
+      "dyRadial": 0.0,
+      "rotAngular": 0.0,
+      "rotAngularFreq": 2,
+      "rotationSpeed": 0.0,
+      "rotationSpeedRadial": 0.0,
+      "sx": 1.0,
+      "sy": 1.0,
+      "zoomAngular": 0.0,
+      "zoomAngularFreq": 2,
+      "zoomBase": 0.9950000047683716,
+      "zoomRadial": 0.0
+    },
+    "gamma": 1.0,
+    "halfLife": 0.5,
+    "infiniteZoom": {
+      "blendMode": 2,
+      "centerLissajous": {
+        "amplitude": 0.10000000149011612,
+        "freqX1": 0.27000001072883606,
+        "freqX2": 0.44999998807907104,
+        "freqY1": 0.699999988079071,
+        "freqY2": 0.6499999761581421,
+        "motionSpeed": 0.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 2.0899999141693115
+      },
+      "centerX": 0.5,
+      "centerY": 0.5,
+      "enabled": true,
+      "layerRotate": 0.0,
+      "layers": 2,
+      "offsetLissajous": {
+        "amplitude": 0.10000000149011612,
+        "freqX1": 0.6100000143051147,
+        "freqX2": 0.3199999928474426,
+        "freqY1": 0.20000000298023224,
+        "freqY2": 0.0,
+        "motionSpeed": 0.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 2.0899999141693115
+      },
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "parallaxStrength": 2.0,
+      "speed": -1.0,
+      "spiralAngle": 0.0,
+      "spiralTwist": 0.0,
+      "warpFreq": 3.0,
+      "warpSpeed": 0.5,
+      "warpStrength": 0.0,
+      "warpType": 0,
+      "zoomDepth": 1.0
+    },
+    "motionScale": 1.0,
+    "proceduralWarp": {
+      "warp": 0.0,
+      "warpScale": 1.0,
+      "warpSpeed": 1.0
+    },
+    "solarize": {
+      "amount": 1.0,
+      "enabled": true,
+      "threshold": 0.5
+    },
+    "transformOrder": [
+      "Accum Composite",
+      "Twist Cage",
+      "Infinite Zoom",
+      "Solarize",
+      "Color Grade",
+      "Chromatic Aberration",
+      "Bloom",
+      "Bokeh"
+    ],
+    "twistCage": {
+      "baseBright": 0.25,
+      "baseFreq": 55.0,
+      "blendIntensity": 1.0,
+      "blendMode": 2,
+      "contrast": 10.0,
+      "curve": 3.0,
+      "enabled": true,
+      "gain": 10.0,
+      "glowIntensity": 1.0,
+      "gradient": {
+        "gradientStopCount": 2,
+        "gradientStops": [
+          {
+            "color": {
+              "a": 255,
+              "b": 255,
+              "g": 255,
+              "r": 0
+            },
+            "position": 0.0
+          },
+          {
+            "color": {
+              "a": 255,
+              "b": 255,
+              "g": 0,
+              "r": 255
+            },
+            "position": 1.0
+          }
+        ],
+        "mode": 2
+      },
+      "layerCount": 20,
+      "lineWidth": 1.0,
+      "lissajous": {
+        "amplitude": 3.140000104904175,
+        "freqX1": 0.07000000029802322,
+        "freqX2": 0.3100000023841858,
+        "freqY1": 0.10999999940395355,
+        "freqY2": 0.23999999463558197,
+        "motionSpeed": 0.0,
+        "offsetX2": 0.30000001192092896,
+        "offsetY2": 2.0899999141693115
+      },
+      "maxFreq": 6000.0,
+      "perspective": 1.0,
+      "scale": 1.0,
+      "scaleRatio": 0.800000011920929,
+      "shape": 1,
+      "twistAngle": 0.0,
+      "twistPitch": 0.0,
+      "twistPitchSpeed": 0.0,
+      "twistRoll": 0.0,
+      "twistRollSpeed": 0.0,
+      "twistSpeed": 0.0
+    }
+  },
+  "lfos": {
+    "0": {
+      "enabled": true,
+      "phaseOffset": 0.0,
+      "rate": 0.0010000000474974513,
+      "waveform": 5
+    },
+    "1": {
+      "enabled": true,
+      "phaseOffset": 0.0,
+      "rate": 0.0010000000474974513,
+      "waveform": 5
+    },
+    "2": {
+      "enabled": true,
+      "phaseOffset": 0.0,
+      "rate": 0.0010000000474974513,
+      "waveform": 5
+    },
+    "3": {
+      "enabled": true,
+      "phaseOffset": 0.0,
+      "rate": 0.0010000000474974513,
+      "waveform": 5
+    },
+    "4": {
+      "enabled": true,
+      "phaseOffset": 0.0,
+      "rate": 0.0010000000474974513,
+      "waveform": 5
+    },
+    "5": {
+      "enabled": true,
+      "phaseOffset": 0.0,
+      "rate": 0.0010000000474974513,
+      "waveform": 5
+    },
+    "6": {
+      "enabled": true,
+      "phaseOffset": 0.0,
+      "rate": 0.0010000000474974513,
+      "waveform": 0
+    }
+  },
+  "modBuses": {},
+  "modulation": {
+    "routes": [
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "bloom.intensity",
+        "source": 0
+      },
+      {
+        "amount": -1.0,
+        "curve": 0,
+        "paramId": "solarize.amount",
+        "source": 0
+      },
+      {
+        "amount": 0.05000000074505806,
+        "curve": 0,
+        "paramId": "infiniteZoom.offsetLissajous.motionSpeed",
+        "source": 0
+      },
+      {
+        "amount": 0.10000000149011612,
+        "curve": 0,
+        "paramId": "twistCage.twistRollSpeed",
+        "source": 6
+      },
+      {
+        "amount": 0.05000000074505806,
+        "curve": 0,
+        "paramId": "infiniteZoom.centerLissajous.motionSpeed",
+        "source": 0
+      },
+      {
+        "amount": 0.009999999776482582,
+        "curve": 0,
+        "paramId": "lfo1.rate",
+        "source": 0
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "colorGrade.hueShift",
+        "source": 10
+      },
+      {
+        "amount": 0.10000000149011612,
+        "curve": 0,
+        "paramId": "twistCage.twistPitchSpeed",
+        "source": 5
+      },
+      {
+        "amount": 0.004999999888241291,
+        "curve": 0,
+        "paramId": "lfo4.rate",
+        "source": 2
+      },
+      {
+        "amount": 0.10000000149011612,
+        "curve": 0,
+        "paramId": "twistCage.twistSpeed",
+        "source": 4
+      },
+      {
+        "amount": 0.10000000149011612,
+        "curve": 0,
+        "paramId": "twistCage.twistRoll",
+        "source": 9
+      },
+      {
+        "amount": 0.009999999776482582,
+        "curve": 0,
+        "paramId": "lfo5.rate",
+        "source": 2
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "chromaticAberration.offset",
+        "source": 0
+      },
+      {
+        "amount": 0.10000000149011612,
+        "curve": 0,
+        "paramId": "twistCage.twistAngle",
+        "source": 7
+      },
+      {
+        "amount": 0.10000000149011612,
+        "curve": 0,
+        "paramId": "twistCage.twistPitch",
+        "source": 8
+      },
+      {
+        "amount": 0.014999999664723873,
+        "curve": 0,
+        "paramId": "lfo3.rate",
+        "source": 0
+      },
+      {
+        "amount": 0.019999999552965164,
+        "curve": 0,
+        "paramId": "lfo7.rate",
+        "source": 0
+      },
+      {
+        "amount": 0.05000000074505806,
+        "curve": 0,
+        "paramId": "bokeh.radius",
+        "source": 0
+      },
+      {
+        "amount": 0.004999999888241291,
+        "curve": 0,
+        "paramId": "lfo2.rate",
+        "source": 0
+      },
+      {
+        "amount": 0.014999999664723873,
+        "curve": 0,
+        "paramId": "lfo6.rate",
+        "source": 2
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "twistCage.lissajous.motionSpeed",
+        "source": 0
+      }
+    ]
+  },
+  "name": "TESSARUMP"
+}

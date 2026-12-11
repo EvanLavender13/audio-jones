@@ -21,6 +21,17 @@
     },
     "blurScale": 1.0,
     "clarity": 2.0,
+    "colorGrade": {
+      "brightness": 0.0,
+      "contrast": 1.0,
+      "enabled": true,
+      "highlightsOffset": 0.0,
+      "hueShift": 0.5,
+      "midtonesOffset": 0.0,
+      "saturation": 1.0,
+      "shadowsOffset": 0.0,
+      "temperature": 0.0
+    },
     "crossHatching": {
       "enabled": true,
       "noise": 1.0,
@@ -32,20 +43,20 @@
       "center": {
         "amplitude": 0.5,
         "freqX1": 0.5,
-        "freqX2": 0.0,
+        "freqX2": 0.28999999165534973,
         "freqY1": 0.699999988079071,
-        "freqY2": 0.0,
-        "motionSpeed": 0.10000000149011612,
+        "freqY2": 0.5400000214576721,
+        "motionSpeed": 0.0,
         "offsetX2": 0.30000001192092896,
         "offsetY2": 2.0899999141693115
       },
       "enabled": true,
-      "innerRadius": 0.05000000074505806,
+      "innerRadius": 0.0,
       "rotationOffset": 0.0,
       "rotationSpeed": 0.0,
       "scale": 1024.0,
       "spiralStrength": 2.0,
-      "zoomSpeed": 1.0
+      "zoomSpeed": 0.0
     },
     "feedbackDesaturate": 0.05000000074505806,
     "feedbackFlow": {
@@ -86,13 +97,21 @@
       "twistAngle": 0.0
     },
     "motionScale": 1.0,
+    "perspectiveTilt": {
+      "autoZoom": true,
+      "enabled": true,
+      "fov": 120.0,
+      "pitch": 0.0872664600610733,
+      "roll": 0.2617993950843811,
+      "yaw": -0.0872664600610733
+    },
     "physarum": {
       "accumSenseBlend": 0.0,
       "agentCount": 5000000,
       "attractorCount": 8,
       "blendMode": 2,
       "boostIntensity": 1.0,
-      "boundsMode": 8,
+      "boundsMode": 2,
       "cauchyScale": 0.10000000149011612,
       "color": {
         "gradientStopCount": 3,
@@ -150,14 +169,14 @@
       },
       "orbitOffset": 1.0,
       "repulsionStrength": 1.0,
-      "respawnMode": false,
+      "respawnMode": true,
       "samplingExponent": 0.0,
-      "sensorAngle": 4.1015238761901855,
+      "sensorAngle": 3.141592502593994,
       "sensorDistance": 1.0,
       "sensorDistanceVariance": 0.0,
       "sprintFactor": 5.0,
       "stepSize": 0.10000000149011612,
-      "turningAngle": 0.4363323152065277,
+      "turningAngle": 0.7853981256484985,
       "vectorSteering": true,
       "walkMode": 0
     },
@@ -173,13 +192,52 @@
       "Cross-Hatching",
       "Kaleidoscope",
       "Escher Droste",
-      "Bloom"
+      "Color Grade",
+      "Bloom",
+      "Perspective Tilt"
     ]
   },
-  "lfos": {},
+  "lfos": {
+    "0": {
+      "enabled": true,
+      "phaseOffset": 0.0,
+      "rate": 0.0010000000474974513,
+      "waveform": 0
+    },
+    "1": {
+      "enabled": true,
+      "phaseOffset": 0.0,
+      "rate": 0.0010000000474974513,
+      "waveform": 0
+    }
+  },
   "modBuses": {},
   "modulation": {
     "routes": [
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "kaleidoscope.twistAngle",
+        "source": 5
+      },
+      {
+        "amount": 0.004999999888241291,
+        "curve": 0,
+        "paramId": "lfo2.rate",
+        "source": 0
+      },
+      {
+        "amount": 0.05000000074505806,
+        "curve": 0,
+        "paramId": "kaleidoscope.rotationSpeed",
+        "source": 0
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "physarum.sensorAngle",
+        "source": 4
+      },
       {
         "amount": 1.0,
         "curve": 0,
@@ -187,7 +245,7 @@
         "source": 0
       },
       {
-        "amount": 0.25,
+        "amount": 0.5,
         "curve": 0,
         "paramId": "physarum.stepSize",
         "source": 0
@@ -205,6 +263,12 @@
         "source": 0
       },
       {
+        "amount": 0.009999999776482582,
+        "curve": 0,
+        "paramId": "lfo1.rate",
+        "source": 0
+      },
+      {
         "amount": 1.0,
         "curve": 0,
         "paramId": "bilateral.spatialSigma",
@@ -215,6 +279,30 @@
         "curve": 0,
         "paramId": "physarum.sensorDistance",
         "source": 0
+      },
+      {
+        "amount": 0.10000000149011612,
+        "curve": 0,
+        "paramId": "escherDroste.zoomSpeed",
+        "source": 0
+      },
+      {
+        "amount": 0.10000000149011612,
+        "curve": 0,
+        "paramId": "escherDroste.rotationSpeed",
+        "source": 0
+      },
+      {
+        "amount": 0.05000000074505806,
+        "curve": 0,
+        "paramId": "escherDroste.center.motionSpeed",
+        "source": 0
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "colorGrade.hueShift",
+        "source": 4
       }
     ]
   },

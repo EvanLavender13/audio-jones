@@ -1,6 +1,6 @@
 {
   "audio": {
-    "channelMode": 0
+    "channelMode": 3
   },
   "drawableCount": 2,
   "drawables": [
@@ -15,11 +15,11 @@
             "r": 255
           }
         },
-        "drawInterval": 0,
+        "drawInterval": 0.0,
         "enabled": true,
         "opacity": 1.0,
         "rotationAngle": 0.0,
-        "rotationSpeed": 0.12217304855585098,
+        "rotationSpeed": 0.0,
         "x": 0.5,
         "y": 0.5
       },
@@ -30,9 +30,11 @@
         "amplitudeScale": 0.3499999940395355,
         "colorShift": 0.0,
         "colorShiftSpeed": 0.0,
+        "pointCount": 128.0,
         "radius": 0.25,
-        "smoothness": 100.0,
-        "thickness": 25.0,
+        "smoothness": 10.0,
+        "style": 0,
+        "thickness": 10.0,
         "waveformMotionScale": 1.0
       }
     },
@@ -62,7 +64,7 @@
           ],
           "mode": 2
         },
-        "drawInterval": 0,
+        "drawInterval": 0.0,
         "enabled": true,
         "opacity": 1.0,
         "rotationAngle": 0.0,
@@ -72,33 +74,71 @@
       },
       "id": 2,
       "parametricTrail": {
-        "gateFreq": 0.0,
+        "filled": false,
+        "gateFreq": 10.0,
         "lissajous": {
-          "amplitude": 0.25,
+          "amplitude": 0.5,
           "freqX1": 3.141590118408203,
           "freqX2": 0.7283400297164917,
           "freqY1": 1.0,
           "freqY2": 2.781373977661133,
-          "motionSpeed": 1.0,
-          "offsetX": 0.30000001192092896,
-          "offsetY": 3.4791200160980225,
-          "phase": 0.0
+          "motionSpeed": 0.10000000149011612,
+          "offsetX2": 0.30000001192092896,
+          "offsetY2": 2.0899999141693115
         },
-        "shapeType": 0,
-        "size": 25.0,
-        "filled": true
+        "motionType": 1,
+        "randomWalk": {
+          "boundaryMode": 1,
+          "driftStrength": 0.30000001192092896,
+          "seed": 0,
+          "smoothness": 0.0,
+          "stepSize": 0.0010000000474974513,
+          "tickRate": 60.0
+        },
+        "shapeType": 2,
+        "size": 100.0,
+        "strokeThickness": 10.0
       },
       "path": 1,
       "type": 3
     }
   ],
   "effects": {
+    "accumBlendIntensity": 1.0,
+    "accumBlendMode": 2,
+    "bloom": {
+      "enabled": true,
+      "intensity": 0.5,
+      "iterations": 5,
+      "knee": 0.5,
+      "threshold": 0.800000011920929
+    },
     "blurScale": 1.0,
+    "chromaticAberration": {
+      "enabled": true,
+      "falloff": 0.5,
+      "offset": 0.0,
+      "samples": 3.0
+    },
     "clarity": 0.0,
     "crt": {
       "curvatureAmount": 0.20000000298023224,
+      "curvatureEnabled": true,
       "enabled": true,
-      "vignetteEnabled": true
+      "maskBorder": 0.800000011920929,
+      "maskIntensity": 0.699999988079071,
+      "maskMode": 0,
+      "maskSize": 8.0,
+      "pulseEnabled": false,
+      "pulseIntensity": 0.029999999329447746,
+      "pulseSpeed": 20.0,
+      "pulseWidth": 60.0,
+      "scanlineBrightBoost": 0.5,
+      "scanlineIntensity": 0.30000001192092896,
+      "scanlineSharpness": 1.5,
+      "scanlineSpacing": 2.0,
+      "vignetteEnabled": true,
+      "vignetteExponent": 0.4000000059604645
     },
     "feedbackDesaturate": 0.05000000074505806,
     "feedbackFlow": {
@@ -140,6 +180,11 @@
       "blockMaskTintB": 0.5,
       "blockMaskTintG": 0.0,
       "blockMaskTintR": 1.0,
+      "blockMultiplyControl": 0.10000000149011612,
+      "blockMultiplyEnabled": false,
+      "blockMultiplyIntensity": 1.0,
+      "blockMultiplyIterations": 6,
+      "blockMultiplySize": 40.0,
       "blockOffset": 0.20000000298023224,
       "blockThreshold": 0.0,
       "colSliceBurstFreq": 4.0,
@@ -181,53 +226,60 @@
       "warpSpeed": 1.0
     },
     "transformOrder": [
-      "Glitch"
+      "Accum Composite",
+      "Glitch",
+      "CRT",
+      "Bloom",
+      "Chromatic Aberration"
     ]
   },
-  "lfos": [
-    {
-      "enabled": false,
-      "rate": 0.10000000149011612,
-      "waveform": 0
-    },
-    {
-      "enabled": false,
-      "rate": 0.10000000149011612,
-      "waveform": 0
-    },
-    {
-      "enabled": false,
-      "rate": 0.10000000149011612,
-      "waveform": 0
-    },
-    {
-      "enabled": false,
-      "rate": 0.10000000149011612,
-      "waveform": 0
-    },
-    {
-      "enabled": false,
-      "rate": 0.10000000149011612,
-      "waveform": 0
-    },
-    {
-      "enabled": false,
-      "rate": 0.10000000149011612,
-      "waveform": 0
-    },
-    {
-      "enabled": false,
-      "rate": 0.10000000149011612,
-      "waveform": 0
-    },
-    {
-      "enabled": false,
-      "rate": 0.10000000149011612,
-      "waveform": 0
-    }
-  ],
+  "lfos": {},
+  "modBuses": {},
   "modulation": {
-    "routes": []
+    "routes": [
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "chromaticAberration.samples",
+        "source": 0
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "drawable.2.randomWalk.stepSize",
+        "source": 0
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "drawable.2.lissajous.motionSpeed",
+        "source": 0
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "chromaticAberration.offset",
+        "source": 0
+      },
+      {
+        "amount": 1.0,
+        "curve": 0,
+        "paramId": "drawable.2.randomWalk.smoothness",
+        "source": 0
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "drawable.2.rotationSpeed",
+        "source": 0
+      },
+      {
+        "amount": 0.5,
+        "curve": 0,
+        "paramId": "drawable.2.gateFreq",
+        "source": 0
+      }
+    ]
   },
   "name": "BUZZBUZZ"
 }
