@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-11 — CROPPLE
+
+### New Effects
+- 46 new presets
+
+### Enhancements
+- **LED output** — streams the final frame to an LED grid over DDP/UDP: center-crops to the grid's aspect, downsamples, applies LED gamma and brightness. Has its own LED panel with a preview of what the LEDs will look like, and saves settings to `audiojones_settings.json`
+- `scripts/ddp_receiver.py` shows received frames in a window so you can test without the hardware (`--raw` turns off the gamma preview)
+- 11 updated presets
+
 ## 2026-05-09 — INKWEAVE
 
 ### New Effects
